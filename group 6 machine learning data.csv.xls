@@ -1,0 +1,621 @@
+Vehicle,Weather,Location,Zone,Distance in km,Timetaken in km
+Bike,Clear,Maryland,Mainland,12.2,46
+Bike,Rainy,Victoria Island,Island,10.7,41
+Bike,Rainy,Gbagada,Mainland,5.9,18
+Bicycle,Rainy,Berger,Outskirt,17.2,108
+Car,Rainy,Victoria Island,Island,13,61
+Car,Clear,Ikorodu,Outskirt,42.8,115
+Bike,Clear,Oshodi,Mainland,10.8,38
+Bike,Clear,Ketu,Mainland,8.9,22
+Car,Stormy,Maryland,Mainland,4.9,25
+bike,Hazy,Oniru,Island,6.7,25
+Bike,Clear,Oshodi,Mainland,19.5,49
+Bike,Clear,Badagry,Outskirt,32.4,62
+Car,Clear,Oshodi,Mainland,15.3,59
+Car,Cloudy,Oniru,Island,15.4,80
+Car,Clear,Ajah,Island,12.8,49
+Bicycle,Clear,Yaba,Mainland,7,41
+Bicycle,Clear,Maryland,Mainland,12.3,79
+Car,Clear,Oniru,Island,28,101
+Bike,Rainy,Victoria Island,Island,14.4,60
+Bike,Clear,Ikeja,Mainland,8.5,20
+Bike,Rainy,Ogba,Mainland,7,25
+Bike,Cloudy,Jakande,Island,5.9,16
+Bike,Hazy,Sangotedo,Outskirt,16.7,43
+Car,Rainy,Alagbado,Outskirt,25.1,100
+Car,Clear,Berger,Outskirt,29.3,96
+Bike,Clear,Victoria Island,Island,17.6,39
+Car,Cloudy,Berger,Outskirt,22.6,68
+Bike,Cloudy,Jakande,Island,17.7,51
+Bike,Hazy,Ogba,Mainland,2,10
+Bike,Clear,Badagry,Outskirt,42.9,93
+Bike,Clear,Gbagada,Mainland,10.9,26
+Car,Rainy,Maryland,Mainland,23.5,94
+Bicycle,Clear,Festac,Mainland,5.1,40
+Bike,Clear,Anthony,Mainland,19.6,55
+car,Hazy,Epe,Outskirt,28.6,85
+Bike,Clear,Lekki Phase 1,Island,14.4,38
+Bike,Rainy,Jakande,Island,5.7,50
+Bike,Rainy,Surulere,Mainland,4.8,24
+Car,Clear,Ketu,Mainland,7.1,34
+Car,Rainy,Surulere,Mainland,10.7,47
+Van,Clear,Gbagada,Mainland,9.6,59
+Bike,Stormy,Ajah,Island,16.9,72
+Bike,Cloudy,Ajah,Island,28,101
+Car,Cloudy,Yaba,Mainland,9,39
+Bike,Cloudy,Oniru,Island,4.6,30
+Van,Clear,Surulere,Mainland,16.8,72
+Bike,Clear,Lekki Phase 1,Island,12.4,40
+Car,Clear,Ogba,Mainland,15.2,45
+Bicycle,Cloudy,Surulere,Mainland,6.7,45
+Car,Hazy,Ikate,Island,5.1,23
+Car,Rainy,Ogba,Mainland,13.5,51
+Van,Clear,Lekki Phase 1,Island,28,99
+Bike,Clear,Gbagada,Mainland,18,65
+Car,Rainy,Badagry,Outskirt,28,86
+Van,Clear,Ajah,Island,9.5,43
+Bike,Clear,Ogba,Mainland,5.7,21
+Bike,Rainy,Ketu,Mainland,13,68
+Van,Clear,Badagry,Outskirt,54,196
+Bike,Stormy,Ogba,Mainland,3.6,56
+Bike,Rainy,Ketu,Mainland,16.4,63
+Bike,Hazy,Maryland,Mainland,6.9,21
+Car,Clear,Oniru,Island,22.4,73
+Bike,Rainy,Victoria Island,Island,11.9,51
+Bike,Cloudy,Victoria Island,Island,10.1,32
+Bicycle,Cloudy,Oshodi,Mainland,7.9,50
+Bike, Clear,Ogba,Mainland,11.8,26
+Bike,Rainy,Ketu,Mainland,9.8,37
+Bike,Clear,Badagry,Outskirt,45.2,87
+Car,Clear,Oshodi,Mainland,16.2,41
+Bike,Rainy,Surulere,Mainland,7.2,28
+Car,Hazy,Epe,Outskirt,25.7,66
+Car,Clear,Mowe,Outskirt,24.7,71
+Bike,Stormy,Victoria Island,Island,4.7,25
+Car,Rainy,Maryland,Mainland,10.9,78
+Car,Stormy,Festac,Mainland,5,42
+Car,Rainy,Yaba,Mainland,4.2,24
+Car,Cloudy,Alagbado,Outskirt,54,137
+Car,Cloudy,Oniru,Island,14.2,50
+Bike,Hazy,Jakande,Island,6,40
+Bike,Rainy,Gbagada,Mainland,9.3,39
+Car, Clear,Yaba,Mainland,10.5,40
+Van,Rainy,Surulere,Mainland,7.3,42
+Bike,Rainy,Oshodi,Mainland,24.5,74
+Bicycle,Rainy,Jakande,Island,5.2,34
+Bike,Clear,Ogba,Mainland,10.3,44
+Bike,Cloudy,Yaba,Mainland,4.8,10
+Car,Clear,Mowe,Outskirt,24.7,62
+Bicycle,Rainy,Oniru,Island,13.9,96
+Bike,Clear,Ikoyi,Island,15.7,51
+Bike,Hazy,Ikeja,Mainland,3.7,21
+Bike,Stormy,Festac,Mainland,3.2,15
+bike,Cloudy,Ogba,Mainland,6,19
+Bike,Clear,Maryland,Mainland,14.9,33
+Van,Clear,Yaba,Mainland,9.1,43
+Bike,Clear,Oshodi,Mainland,12.3,28
+Van,Clear,Ikate,Island,19.4,82
+Bicycle,Clear,Ajah,Island,2.1,52
+Van,Rainy,Ogba,Mainland,12.5,59
+Car,Rainy,Ikate,Island,10.4,57
+Bike,Rainy,Victoria Island,Island,9.1,35
+Bike,Clear,Alagbado,Outskirt,54,107
+Car,Hazy,Victoria Island,Island,9.1,36
+Bike,Clear,Ajah,Island,9.9,38
+Bike,Hazy,Gbagada,Mainland,12.1,37
+Van,Stormy,Victoria Island,Island,24.8,159
+Car,Rainy,Lekki Phase 1,Island,8.1,46
+Van,Rainy,Yaba,Mainland,4.1,22
+Bike,Cloudy,Oniru,Island,6.5,29
+Car,Rainy,Ikoyi,Island,12,63
+Bike,Clear,Oshodi,Mainland,11.7,30
+Bike,Rainy,Ikeja,Mainland,9.1,25
+Van,Clear,Gbagada,Mainland,15.1,87
+Bike,Cloudy,Oniru,Island,15.3,39
+Bike,Cloudy,Alagbado,Outskirt,23.6,52
+Van,Cloudy,Ikorodu,Outskirt,43.7,149
+Bike,Clear,Badagry,Outskirt,25.3,58
+Van,Rainy,Yaba,Mainland,5.1,32
+Bike,Clear,Anthony,Mainland,12.9,56
+Car,Clear,Ikeja,Mainland,12.3,33
+Van,Hazy,Surulere,Mainland,11.8,50
+Bike,Clear,Victoria Island,Island,10.1,29
+Car,Clear,Oshodi,Mainland,8.4,30
+Car,Cloudy,Gbagada,Mainland,12.6,48
+Bicycle,Clear,Yaba,Mainland,8,49
+Bike,Cloudy,Ketu,Mainland,3.7,18
+Bike,Rainy,Ajah,Island,20.7,77
+Car,Stormy,Epe,Outskirt,36.3,143
+Van,Cloudy,Badagry,Outskirt,21.4,67
+Bike,Clear,Victoria Island,Island,4.8,24
+Bicycle,Clear,Surulere,Mainland,3.4,19
+Car,Clear,Anthony,Mainland,3.4,18
+Bike,Clear,Anthony,Mainland,9.7,21
+Car,Cloudy,Mowe,Outskirt,29.4,74
+Bike,Clear,Ogba,Mainland,11.2,26
+Car,Clear,Ikeja,Mainland,12.9,51
+Bike,Rainy,Ogba,Mainland,10.2,38
+Car,Clear,Sangotedo,Outskirt,35.4,93
+Car,Rainy,Ikoyi,Island,11.3,53
+Car,Clear,Anthony,Mainland,16.7,65
+Van,Clear,Ketu,Mainland,13.7,62
+Bike,Clear,Mowe,Outskirt,36.4,58
+Bike,Rainy,Ikoyi,Island,19.2,81
+Bike,Clear,Ikoyi,Island,4.7,16
+Bike,Clear,Oshodi,Mainland,17.2,44
+Bike,Rainy,Jakande,Island,11.3,39
+Car,Rainy,Jakande,Island,27.7,141
+Car,Hazy,Sangotedo,Outskirt,45.8,131
+Bike,Clear,Jakande,Island,4.8,14
+Car,Clear,Victoria Island,Island,28,107
+Bike,Clear,Anthony,Mainland,11.4,21
+Bike,Clear,Jakande,Island,2.2,9
+Van,Rainy,Jakande,Island,8.1,43
+Bike,Clear,Gbagada,Mainland,8.4,24
+Bike,Clear,Gbagada,Mainland,5.7,16
+Car,Rainy,Ikoyi,Island,17.2,70
+Bike,Clear,Epe,Outskirt,33.9,59
+Bike,Clear,Lekki Phase 1,Island,8.4,27
+Car,Clear,Berger,Outskirt,25,67
+Bike,Clear,Victoria Island,Island,9.8,34
+Car,Hazy,Yaba,Mainland,9.4,42
+Bicycle,Clear,Gbagada,Mainland,18.6,94
+Car,Rainy,Ikate,Island,10.3,44
+Car,Rainy,Ikeja,Mainland,15,53
+Car,Rainy,Jakande,Island,11.1,58
+Bike,Clear,Anthony,Mainland,12.2,41
+Van,Cloudy,Sangotedo,Outskirt,23.2,78
+Van,Rainy,Oshodi,Mainland,22,136
+Van,Hazy,Ikorodu,Outskirt,39.1,135
+Van,Rainy,Ikeja,Mainland,12.1,53
+Car,Rainy,Ogba,Mainland,18.9,75
+Van,Clear,Ketu,Mainland,4.7,19
+Bike,Cloudy,Gbagada,Mainland,5.3,24
+Bike,Rainy,Gbagada,Mainland,21.2,62
+Bike,Clear,Ajah,Island,16.7,36
+Car,Rainy,Ikorodu,Outskirt,36,131
+Bike,Rainy,Oniru,Island,9.5,34
+Car,Cloudy,Badagry,Outskirt,31.8,84
+Car,Rainy,Anthony,Mainland,8.8,36
+Bike,Clear,Maryland,Mainland,14.7,35
+Car, Stormy,Anthony,Mainland,12.3,60
+Car,Clear,Badagry,Outskirt,25.1,75
+Bike,Hazy,Yaba,Mainland,17.8,46
+Van,Clear,Maryland,Mainland,4.5,15
+Car,Cloudy,Maryland,Mainland,11.8,33
+Bike,Clear,Lekki Phase 1,Island,8.3,57
+Bike,Hazy,Victoria Island,Island,16.8,46
+Car,Cloudy,Maryland,Mainland,5.4,25
+Bike,Clear,Yaba,Mainland,16,34
+Car,Clear,Sangotedo,Outskirt,54,137
+Bike,Clear,Festac,Mainland,4.2,23
+Bike,Cloudy,Ogba,Mainland,12,37
+Bike,Cloudy,Alagbado,Outskirt,50,103
+Car,Clear,Oniru,Island,9.7,57
+Van,Rainy,Ketu,Mainland,5.9,37
+Bike,Clear,Oniru,Island,19.1,49
+Bike,Clear,Yaba,Mainland,12.9,31
+Van,Clear,Gbagada,Mainland,22.4,82
+Bike,Cloudy,Anthony,Mainland,3.5,17
+Bike,Stormy,Jakande,Island,18.9,86
+Car,Cloudy,Lekki Phase 1,Island,8.1,28
+Van,Clear,Sangotedo,Outskirt,28.7,87
+Bike,Clear,Oshodi,Mainland,5.8,27
+Bike,Cloudy,Oshodi,Mainland,24.5,64
+Van,Hazy,Gbagada,Mainland,,66
+Bicycle,Rainy,Ikeja,Mainland,5.1,35
+Van,Clear,Oniru,Island,9.2,36
+Car,Rainy,Ajah,Island,7.2,44
+Car,Hazy,Berger,Outskirt,16.4,49
+Bike,Clear,Maryland,Mainland,12.3,38
+Car,Clear,Ikorodu,Outskirt,42,106
+Bike,Cloudy,Festac,Mainland,24.5,72
+Bike,Cloudy,Festac,Mainland,10.5,34
+Bike,Cloudy,Ikoyi,Island,12.6,41
+Car,Clear,Victoria Island,Island,3.4,29
+Car,Rainy,Yaba,Mainland,4.3,18
+Car,Rainy,Lekki Phase 1,Island,11.5,67
+Bike,Clear,Ikate,Island,7.5,29
+Bike,Rainy,Alagbado,Outskirt,15.9,44
+Bike,Stormy,Maryland,Mainland,9.7,56
+Van,Clear,Badagry,Outskirt,45.6,148
+Bike,Clear,Ikate,Island,11.9,50
+Bike,Clear,Ikeja,Mainland,10.8,23
+Bike,Cloudy,Ketu,Mainland,7.9,20
+Bike,Stormy,Ketu,Mainland,22,82
+Car,Clear,Ogba,Mainland,13.2,39
+Car,Rainy,Maryland,Mainland,15.5,61
+Bike,clear,Festac,Mainland,17.4,39
+Bike,Clear,Anthony,Mainland,7.4,9
+Car,Clear,Mowe,Outskirt,42.1,114
+Car,Rainy,Ikoyi,Island,14.8,67
+Bike,Rainy,Ikorodu,Outskirt,54,137
+Car,Cloudy,Anthony,Mainland,5.6,29
+Bicycle,Cloudy,Oniru,Island,7.4,43
+Bike,Clear,Ikeja,Mainland,7.5,19
+Bicycle,Hazy,Ikate,Island,2.4,25
+Bike,Rainy,Victoria Island,Island,20.5,76
+Bike,Clear,Ketu,Mainland,4.7,16
+Bike,Clear,Gbagada,Mainland,24.3,52
+Car,Cloudy,Ikoyi,Island,12.3,46
+Bike,Rainy,Ajah,Island,7.2,37
+Car,Hazy,Jakande,Island,8.4,37
+Bike,Hazy,Ikate,Island,13.3,36
+Bike,Clear,Gbagada,Mainland,6.5,16
+Bike,Cloudy,Gbagada,Mainland,20.9,52
+Car,Rainy,Ikoyi,Island,13.7,58
+Bike,Clear,Anthony,Mainland,20.7,48
+Bike,Rainy,Ajah,Island,19.5,83
+Car,Cloudy,Mowe,Outskirt,36.7,116
+Bike,Clear,Ikate,Island,7.3,38
+Car,Rainy,Surulere,Mainland,4.5,25
+Car,Hazy,Oniru,Island,20,115
+Bike,Cloudy,Maryland,Mainland,8.5,47
+Van,Clear,Oshodi,Mainland,24.5,74
+Bike,Cloudy,Yaba,Mainland,6.4,23
+Van,Clear,Ikeja,Mainland,24.3,97
+Bike,Clear,Alagbado,Outskirt,35,66
+Bike,Cloudy,Gbagada,Mainland,10.3,37
+Bike,Clear,Gbagada,Mainland,18.9,65
+Bike,Hazy,Jakande,Island,12.4,49
+Bike,Hazy,Yaba,Mainland,14.4,51
+Bike,Clear,Ketu,Mainland,,14
+Bike,Clear,Gbagada,Mainland,5.4,16
+Bike,Rainy,Gbagada,Mainland,9.7,30
+Bike,Hazy,Oshodi,Mainland,10.3,30
+Car,Stormy,Mowe,Outskirt,32.4,155
+Bike,Cloudy,Ajah,Island,9.1,20
+Car,Cloudy,Anthony,Mainland,10.1,41
+Car,Stormy,Berger,Outskirt,26,118
+Bike,Clear,Anthony,Mainland,9.4,27
+Bike,Cloudy,Mowe,Outskirt,54,128
+Car, Cloudy,Ikate,Island,6.9,36
+Bike,Rainy,Ikeja,Mainland,6.8,24
+Bike,Clear,Badagry,Outskirt,39.9,72
+Car,Hazy,Ogba,Mainland,23.6,75
+Van,Clear,Surulere,Mainland,19.3,74
+Car,Cloudy,Lekki Phase 1,Island,16.3,62
+Bike,Clear,Alagbado,Outskirt,20.4,55
+Bike, Clear,Victoria Island,Island,6.5,23
+Van,Clear,Ikeja,Mainland,12.1,52
+Bike,Cloudy,Gbagada,Mainland,12.8,36
+Car,Cloudy,Alagbado,Outskirt,31.2,78
+Bicycle, Rainy,Lekki Phase 1,Island,15.7,116
+Bike,Clear,Ikoyi,Island,3.7,18
+Car,Cloudy,Yaba,Mainland,18.1,63
+Car,Clear,Jakande,Island,24.5,82
+Bike,Rainy,Jakande,Island,16.8,51
+Bike,Rainy,Yaba,Mainland,8.6,35
+Car,Cloudy,Berger,Outskirt,31.5,85
+Bike, Clear,Lekki Phase 1,Island,11.8,34
+Bike,Rainy,Oniru,Island,6,27
+Bike,Clear,Jakande,Island,1.6,17
+Bike,Cloudy,Ajah,Island,7.6,37
+Van,Clear,Surulere,Mainland,12.5,48
+Car,Rainy,Festac,Mainland,8.8,52
+Bike,Rainy,Epe,Outskirt,27,77
+Bike,Clear,Berger,Outskirt,21.5,49
+Car,Rainy,Alagbado,Outskirt,24.3,76
+Car, Rainy,Mowe,Outskirt,26.1,88
+Bike,Clear,Oshodi,Mainland,8.4,30
+Bike,Rainy,Ikoyi,Island,5.2,24
+Car,Hazy,Anthony,Mainland,7.7,53
+Bike,Rainy,Yaba,Mainland,12.3,36
+Van,Clear,Mowe,Outskirt,52.3,152
+Bike,Clear,Ikeja,Mainland,6.5,24
+Van,Rainy,Ketu,Mainland,22,110
+Bike,Clear,Ikoyi,Island,5.5,11
+Bike,Clear,Ikate,Island,3,24
+Bike,Hazy,Victoria Island,Island,14.3,47
+Bike,Rainy,Ajah,Island,5.9,38
+Car,Rainy,Ogba,Mainland,24.5,109
+Bike,Cloudy,Ajah,Island,13.7,40
+Bike,Rainy,Ketu,Mainland,5.3,24
+Bike,Clear,Oshodi,Mainland,21.6,48
+Bicycle,Rainy,Anthony,Mainland,6.9,57
+Bike,Clear,Ikoyi,Island,2.8,11
+Van,Cloudy,Ikorodu,Outskirt,24.5,72
+Van,Cloudy,Ikeja,Mainland,5.8,27
+Bike,Clear,Oniru,Island,14.8,33
+Van,Cloudy,Sangotedo,Outskirt,49.4,158
+Car,Rainy,Lekki Phase 1,Island,8.7,47
+Bicycle,Cloudy,Ketu,Mainland,3.3,31
+Bike,Clear,Ikoyi,Island,11,18
+Bike,Clear,Jakande,Island,6.9,24
+Bike,Clear,Festac,Mainland,5.4,22
+Bike,Clear,Oshodi,Mainland,19.7,48
+Car,Stormy,Berger,Outskirt,32.3,135
+Bike,Rainy,Surulere,Mainland,7.5,33
+Car,Rainy,Ajah,Island,6.4,43
+Car,Clear,Badagry,Outskirt,18.2,68
+Bike,Cloudy,Ajah,Island,7.2,39
+Car,Cloudy,Berger,Outskirt,19.9,60
+Car,Cloudy,Epe,Outskirt,35.6,103
+Bike,Rainy,Yaba,Mainland,6.7,47
+Van,Rainy,Lekki Phase 1,Island,8.7,37
+Van,Clear,Berger,Outskirt,27.5,74
+Van,Cloudy,Ikoyi,Island,5.8,26
+Car,Clear,Epe,Outskirt,28.4,74
+Bike,clear,Yaba,Mainland,24.5,63
+Van,Cloudy,Ikate,Island,5.9,29
+Bike,Hazy,Ikoyi,Island,3.2,31
+Car,Stormy,Victoria Island,Island,7.3,52
+Bike,Rainy,Lekki Phase 1,Island,12,45
+Bike,Rainy,Ogba,Mainland,7.6,62
+Van,Clear,Festac,Mainland,9.9,37
+Car,Rainy,Ikoyi,Island,5.5,32
+Bike,Clear,Oshodi,Mainland,11.5,27
+Bike,Hazy,Ikate,Island,19,53
+car,Rainy,Gbagada,Mainland,7.4,29
+Bike,Hazy,Gbagada,Mainland,11.2,35
+Car,Cloudy,Sangotedo,Outskirt,54,175
+Car,Rainy,Lekki Phase 1,Island,5.3,35
+Van,Clear,Badagry,Outskirt,42.1,116
+Bike,Clear,Ikoyi,Island,13.4,28
+Bike,Cloudy,Anthony,Mainland,9.1,19
+Car,Rainy,Lekki Phase 1,Island,16.3,65
+Bike,Cloudy,Ikate,Island,11.6,34
+Van,Cloudy,Victoria Island,Island,20.3,93
+Bicycle, Clear,Victoria Island,Island,11,76
+Van,Rainy,Gbagada,Mainland,6.7,37
+Bike,Rainy,Lekki Phase 1,Island,9.8,36
+Bike,Rainy,Lekki Phase 1,Island,4.8,18
+Bike,Clear,Yaba,Mainland,7.2,30
+Bike,Cloudy,Ogba,Mainland,5.2,21
+Car,Stormy,Ikorodu,Outskirt,33.9,149
+Bike,Rainy,Ketu,Mainland,16.8,59
+Van,Rainy,Festac,Mainland,24.5,126
+Bike,Cloudy,Oshodi,Mainland,5.1,23
+Bike,Clear,Lekki Phase 1,Island,16.3,48
+Bike,Clear,Oniru,Island,2.3,10
+Bike,Cloudy,Surulere,Mainland,24.5,77
+Bicycle,Rainy,Gbagada,Mainland,16.3,100
+Bike,Rainy,Surulere,Mainland,21.7,69
+Bike,Hazy,Mowe,Outskirt,54,114
+Car,Stormy,Oniru,Island,8.6,50
+Bike,Rainy,Surulere,Mainland,3.2,12
+Bike,Clear,Surulere,Mainland,3.8,29
+Car,Clear,Badagry,Outskirt,38.1,103
+Car,Clear,Berger,Outskirt,35.6,104
+Bike,Stormy,Lekki Phase 1,Island,11.1,46
+Bike,Cloudy,Ikate,Island,8,29
+Car,Clear,Surulere,Mainland,9.3,34
+Bike,Cloudy,Ikeja,Mainland,2.4,9
+Car,Rainy,Oshodi,Mainland,16.8,82
+Bike,Clear,Maryland,Mainland,11.5,40
+Van,Rainy,Ikoyi,Island,7.5,49
+Bike,Rainy,Ikate,Island,10.5,39
+Bike,Clear,Anthony,Mainland,8.5,20
+Bike,Rainy,Festac,Mainland,18.9,64
+Bike,Rainy,Oniru,Island,6.9,25
+Car,Rainy,Ikate,Island,12.1,50
+Van,Clear,Alagbado,Outskirt,21.8,63
+Van,Clear,Berger,Outskirt,37.6,133
+Bike,Cloudy,Surulere,Mainland,13.4,43
+Van,cloudy,Badagry,Outskirt,32.8,118
+Bike,Clear,Epe,Outskirt,27.6,64
+Bike,Clear,Yaba,Mainland,8.5,33
+Car,Clear,Yaba,Mainland,5.4,20
+Bike,Cloudy,Surulere,Mainland,17.2,43
+Car,Clear,Ikoyi,Island,7.5,46
+Bike,Hazy,Lekki Phase 1,Island,5,76
+Van,Hazy,Maryland,Mainland,6.2,32
+Van,Clear,Ikeja,Mainland,14.2,47
+Car,Stormy,Badagry,Outskirt,48.8,202
+Bike,Rainy,Anthony,Mainland,1.9,9
+Bike,Hazy,Ajah,Island,3.7,15
+Car,Clear,Ajah,Island,7.3,48
+Car,Cloudy,Yaba,Mainland,20.2,60
+Van,Clear,Epe,Outskirt,54,163
+Bike,Cloudy,Ogba,Mainland,6.8,15
+Bike,Rainy,Maryland,Mainland,5.5,35
+Bike,Rainy,Ogba,Mainland,5.7,28
+Bike,Cloudy,Maryland,Mainland,10.9,45
+Car,Cloudy,Jakande,Island,22.1,74
+Car,Clear,Ikate,Island,9.6,37
+Bike,Clear,Gbagada,Mainland,24.5,57
+Bike,Clear,Ikate,Island,8.1,30
+Van,Rainy,Oniru,Island,11.1,57
+Van,Clear,Mowe,Outskirt,16.8,63
+Bike,Cloudy,Sangotedo,Outskirt,22.1,52
+Van,Clear,Victoria Island,Island,26.1,111
+Bike,Cloudy,Lekki Phase 1,Island,10,32
+Bike,Clear,Ikeja,Mainland,2.9,9
+Car,Cloudy,Ketu,Mainland,24.3,81
+Car,Clear,Berger,Outskirt,15.2,83
+Bike,Rainy,Ajah,Island,11.9,43
+Car,Clear,Ikorodu,Outskirt,40.9,101
+Bike,Clear,Lekki Phase 1,Island,17.5,47
+bike,Cloudy,Ikorodu,Outskirt,30.1,53
+Bicycle,Clear,Lekki Phase 1,Island,5.6,43
+Van,Clear,Gbagada,Mainland,8.2,30
+Bike,Clear,Surulere,Mainland,8.4,29
+Bike,Clear,Festac,Mainland,7.1,29
+Bike,Stormy,Berger,Outskirt,26.1,89
+Bike,Clear,Ajah,Island,6.4,22
+Van,Cloudy,Badagry,Outskirt,48.6,155
+Bicycle,Clear,Ajah,Island,11.3,76
+Car, Hazy,Maryland,Mainland,24.5,83
+Bike,clear,Jakande,Island,4.9,18
+Car,Clear,Berger,Outskirt,45.1,121
+Bike,clear,Victoria Island,Island,8,27
+Bicycle,Cloudy,Ajah,Island,5.6,28
+Car,Clear,Surulere,Mainland,8.8,13
+Bike,Clear,Victoria Island,Island,9.6,25
+Car,Clear,Oniru,Island,8.8,43
+Bike,Rainy,Ikate,Island,11.9,48
+Van,Cloudy,Oniru,Island,14,74
+Bike,Clear,Yaba,Mainland,5.9,25
+Bike,Rainy,Ikoyi,Island,,55
+Bike,Cloudy,Ikeja,Mainland,9,27
+Bike,Rainy,Oshodi,Mainland,9.5,33
+Bike,Hazy,Yaba,Mainland,9.9,27
+Bike,Rainy,Ikoyi,Island,12.8,52
+Bike,Rainy,Maryland,Mainland,7.2,15
+Car,Cloudy,Ikoyi,Island,12.5,45
+Bicycle,Cloudy,Ketu,Mainland,4.2,33
+Bike, Rainy,Festac,Mainland,13.3,62
+Bike,Clear,Maryland,Mainland,5,12
+Bike,Clear,Ikeja,Mainland,3.3,19
+Bike,Clear,Victoria Island,Island,3.6,17
+Car,Rainy,Ikate,Island,4.2,23
+Car,Rainy,Epe,Outskirt,19.6,73
+Car,Clear,Ajah,Island,7.5,30
+Bicycle,Clear,Ikoyi,Island,13,67
+Bicycle,Clear,Maryland,Mainland,6.5,42
+Bike,Cloudy,Festac,Mainland,8.9,33
+Bike,Hazy,Badagry,Outskirt,35.3,85
+Car,Rainy,Anthony,Mainland,8.3,89
+Van,Clear,Mowe,Outskirt,29.9,137
+Car,Clear,Ketu,Mainland,9.6,38
+Car,Cloudy,Jakande,Island,17.7,85
+Bicycle,Rainy,Jakande,Island,11.2,95
+Bike, Rainy,Jakande,Island,12,41
+Car,Clear,Sangotedo,Outskirt,22.5,78
+Car,Stormy,Badagry,Outskirt,24.5,118
+Car,Clear,Ketu,Mainland,10.8,45
+Bike,Clear,Ikeja,Mainland,9,33
+Car,Hazy,Alagbado,Outskirt,43.7,151
+Bike,Cloudy,Ogba,Mainland,16.3,54
+Van,Cloudy,Gbagada,Mainland,11.6,50
+Van,Cloudy,Victoria Island,Island,23.2,95
+Bike,Rainy,Anthony,Mainland,20.5,64
+Bike,Clear,Victoria Island,Island,6.1,27
+Bicycle,Clear,Yaba,Mainland,11.7,64
+Bike,Clear,Yaba,Mainland,6.3,24
+Bike,Clear,Ogba,Mainland,2.6,13
+Bike,Clear,Victoria Island,Island,22.2,61
+Bike,Clear,Lekki Phase 1,Island,20.1,51
+Bike,Cloudy,Yaba,Mainland,7,23
+Van,Cloudy,Ogba,Mainland,14.6,71
+Car,Cloudy,Mowe,Outskirt,37.3,116
+Van,Clear,Oshodi,Mainland,14,59
+Car,Rainy,Festac,Mainland,12.6,63
+Bicycle,Clear,Surulere,Mainland,17.4,84
+Car,Hazy,Surulere,Mainland,8,36
+Car,Clear,Ikate,Island,17.5,62
+Bike,Rainy,Oshodi,Mainland,7.1,39
+Bike,Rainy,Oshodi,Mainland,11.6,41
+Car,Hazy,Ikoyi,Island,15.7,71
+Bike,Clear,Oshodi,Mainland,6.9,33
+Bike,clear,Ikeja,Mainland,9,26
+Bike,Rainy,Yaba,Mainland,15.2,54
+Van,Stormy,Sangotedo,Outskirt,54,274
+Bike,Rainy,Surulere,Mainland,11.4,35
+Bike,Cloudy,Anthony,Mainland,8.7,29
+Bike,Rainy,Oshodi,Mainland,4.8,11
+Bike,Clear,Ikoyi,Island,10.6,33
+Bike,Cloudy,Jakande,Island,7.9,25
+Bike,Hazy,Festac,Mainland,12.6,30
+Van,Clear,Yaba,Mainland,24.5,93
+Van,Rainy,Ajah,Island,20.7,118
+Car, Cloudy,Oshodi,Mainland,24.5,79
+Bike,Clear,Victoria Island,Island,6.2,15
+Car,Hazy,Ogba,Mainland,6.5,32
+Bicycle,Hazy,Ogba,Mainland,,38
+Bike,Stormy,Epe,Outskirt,35.1,118
+Car,Cloudy,Anthony,Mainland,13.1,42
+car,Rainy,Alagbado,Outskirt,22.2,77
+Bike,Rainy,Ikate,Island,6.7,33
+Bike,Cloudy,Sangotedo,Outskirt,,52
+Bike,Hazy,Mowe,Outskirt,29.2,79
+Bike,Clear,Maryland,Mainland,6.2,21
+Van,Clear,Surulere,Mainland,7.2,35
+Bike,Clear,Oniru,Island,16.8,54
+Car,Clear,Badagry,Outskirt,39.3,103
+Car,Rainy,Badagry,Outskirt,19,70
+bike,Hazy,Victoria Island,Island,6.1,49
+Car,Cloudy,Lekki Phase 1,Island,8.6,53
+Bike,Clear,Ogba,Mainland,7.4,17
+Bike,Clear,Ikeja,Mainland,6.7,67
+Bike,Cloudy,Ikate,Island,4.1,20
+Bike,Hazy,Anthony,Mainland,5.2,64
+Bike,Rainy,Gbagada,Mainland,9.7,31
+Bike,Clear,Lekki Phase 1,Island,14.1,38
+Bike,Rainy,Yaba,Mainland,7.6,16
+Bike,Hazy,Epe,Outskirt,28.2,64
+Bike,Rainy,Lekki Phase 1,Island,11.6,47
+Bike,Rainy,Surulere,Mainland,2.5,12
+Van,Clear,Jakande,Island,11.1,49
+Car,Clear,Sangotedo,Outskirt,43.7,118
+Bike,Clear,Ikeja,Mainland,17.4,47
+Car,Cloudy,Festac,Mainland,5.6,22
+Bicycle,Stormy,Maryland,Mainland,8.5,71
+Bike,Rainy,Oshodi,Mainland,4.2,23
+Bike,Clear,Victoria Island,Island,6.5,17
+Bicycle,Rainy,Ketu,Mainland,17.5,125
+Car,Rainy,Festac,Mainland,7.5,32
+Car,Clear,Badagry,Outskirt,24.4,70
+Van,Cloudy,Ikate,Island,28,105
+Car,Rainy,Ikeja,Mainland,7.3,30
+Bike,Cloudy,Victoria Island,Island,8.8,33
+Bike,Clear,Yaba,Mainland,10.2,24
+Bike,Clear,Epe,Outskirt,21.6,37
+Car,Clear,Oniru,Island,9,30
+Van,Hazy,Ikate,Island,10,57
+Car,Cloudy,Ikeja,Mainland,8.9,35
+Van,Clear,Mowe,Outskirt,16.7,51
+Bike,Rainy,Ajah,Island,2.8,36
+Bike,Rainy,Ikate,Island,17.9,56
+Car,Stormy,Mowe,Outskirt,20.9,87
+Car,Clear,Victoria Island,Island,8.7,35
+Bike,Clear,Yaba,Mainland,5.8,18
+Van,Rainy,Ogba,Mainland,10,47
+Bicycle,Clear,Anthony,Mainland,5.3,29
+Bike,Clear,Anthony,Mainland,6.9,19
+Bike,Cloudy,Anthony,Mainland,21.7,51
+Bike,Cloudy,Surulere,Mainland,12.6,40
+Bike,Hazy,Victoria Island,Island,10.2,37
+Car,Clear,Surulere,Mainland,7.9,46
+Bike,Rainy,Ikoyi,Island,3.2,12
+Bike,Rainy,Maryland,Mainland,12,42
+Bike,Clear,Ogba,Mainland,13.5,76
+Van,Clear,Gbagada,Mainland,10.5,41
+Car,Cloudy,Ikeja,Mainland,8,35
+Bike,Rainy,Festac,Mainland,7.8,22
+Bike,Rainy,Oshodi,Mainland,19,69
+Bike,Clear,Ogba,Mainland,4.4,47
+Car,Cloudy,Ikate,Island,8.1,35
+Car,Clear,Ikoyi,Island,14.1,51
+Van,Rainy,Ikorodu,Outskirt,54,212
+Bike,Clear,Ikoyi,Island,28,83
+Bike,Stormy,Anthony,Mainland,10.3,40
+Car,Cloudy,Ogba,Mainland,6.6,30
+Bike,Rainy,Ikate,Island,19.5,66
+Car,Clear,Gbagada,Mainland,16.8,59
+Bike,Cloudy,Surulere,Mainland,6.5,27
+Bike,Cloudy,Epe,Outskirt,36.4,85
+Bike,Rainy,Victoria Island,Island,11.4,39
+Car,Rainy,Epe,Outskirt,30.2,119
+Bike,Rainy,Ikoyi,Island,22.5,84
+Bike,Rainy,Victoria Island,Island,6.4,25
+Car,Clear,Alagbado,Outskirt,31.6,88
+Bike,Cloudy,Yaba,Mainland,7.7,25
+Bicycle,Clear,Ketu,Mainland,4.6,12
+Bike, Clear,Mowe,Outskirt,22.1,48
+Bike,Cloudy,Berger,Outskirt,32.3,79
+Car,Clear,Oshodi,Mainland,14.6,63
+Bike,Clear,Oshodi,Mainland,3.1,15
+Bike,Cloudy,Ogba,Mainland,5.9,16
+Bike,Hazy,Victoria Island,Island,2.9,28
+Bike,Clear,Gbagada,Mainland,18.8,35
+Car,Clear,Ikate,Island,8.8,46
+Bike,Cloudy,Anthony,Mainland,9,25
+Bike,Rainy,Oshodi,Mainland,,64
+Car,Clear,Gbagada,Mainland,7.8,32
+Car,Clear,Ikorodu,Outskirt,45.3,118
+Bike,Hazy,Mowe,Outskirt,20.9,51
+Bike,Cloudy,Ikeja,Mainland,5,21
+Bike,Rainy,Oniru,Island,7.4,36
+Bike,Hazy,Ajah,Island,11.6,28
+Van,Cloudy,Anthony,Mainland,8.5,46
+Car,Rainy,Festac,Mainland,7.9,67
+Bike,Rainy,Victoria Island,Island,19.6,68
+car,Clear,Yaba,Mainland,20.5,67
+Van,Clear,Maryland,Mainland,24.5,84
+bike,Clear,Oshodi,Mainland,15.1,39
+Car,Clear,Ketu,Mainland,15.7,45
+Bike,clear,Maryland,Mainland,7.5,20
+bike,Clear,Ogba,Mainland,8.4,14
+Car,Rainy,Ikorodu,Outskirt,16.2,57
+Bike,Clear,Surulere,Mainland,11,24
