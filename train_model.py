@@ -11,7 +11,7 @@ from sklearn.linear_model import LinearRegression
 from sklearn.ensemble import RandomForestRegressor
 from sklearn.metrics import mean_absolute_error, r2_score
 
-DATA_FILE = "ml_proj_cleaned.csv"      
+DATA_FILE = "group_6_cleaned_data.csv"      
 FEATURES = ["Vehicle", "Weather", "Location", "Zone", "Distance in km"]
 NUM_COLS = ["Distance in km"]
 CAT_COLS = ["Vehicle", "Weather", "Location", "Zone"]

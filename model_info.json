@@ -1,0 +1,65 @@
+{
+  "model_name": "Linear Regression",
+  "target": "Timetaken in km",
+  "target_unit": "minutes",
+  "input_columns": [
+    "Vehicle",
+    "Weather",
+    "Location",
+    "Zone",
+    "Distance in km"
+  ],
+  "categorical_options": {
+    "Vehicle": [
+      "Bicycle",
+      "Bike",
+      "Car",
+      "Van"
+    ],
+    "Weather": [
+      "Clear",
+      "Cloudy",
+      "Hazy",
+      "Rainy",
+      "Stormy"
+    ],
+    "Location": [
+      "Ajah",
+      "Alagbado",
+      "Anthony",
+      "Badagry",
+      "Berger",
+      "Epe",
+      "Festac",
+      "Gbagada",
+      "Ikate",
+      "Ikeja",
+      "Ikorodu",
+      "Ikoyi",
+      "Jakande",
+      "Ketu",
+      "Lekki Phase 1",
+      "Maryland",
+      "Mowe",
+      "Ogba",
+      "Oniru",
+      "Oshodi",
+      "Sangotedo",
+      "Surulere",
+      "Victoria Island",
+      "Yaba"
+    ],
+    "Zone": [
+      "Island",
+      "Mainland",
+      "Outskirt"
+    ]
+  },
+  "distance_range_km": [
+    1.6,
+    54.0
+  ],
+  "test_size": 0.2,
+  "random_state": 42,
+  "sklearn_version": "1.9.1"
+}
